@@ -1,3 +1,3 @@
 - [Getting started with Klangfang and Android](https://github.com/Klangfang/android-app/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80-Getting-Started-with-Klangfang-and-Android)
 - [Coding Styles](https://github.com/Klangfang/android-app/wiki/%F0%9F%8E%A8-Coding-Styles)
-- [Guide on using and audio player](https://github.com/Klangfang/android-app/wiki/%F0%9F%8E%B5-Guide-on-using-an-AudioPlayer)
+- [Guide on using an audio player](https://github.com/Klangfang/android-app/wiki/%F0%9F%8E%B5-Guide-on-using-an-AudioPlayer)
